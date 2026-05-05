@@ -8,7 +8,7 @@ namespace CSharpProject1
         {
             if (price < 0 || discount < 0 || discount >100)
                 throw new ArgumentException();
-            return price - (price*(discount/100m));
+            return Math.Round(price - (price*(discount/100m)));
         }
     }
 }

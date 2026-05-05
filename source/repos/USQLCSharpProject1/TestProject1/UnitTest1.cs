@@ -28,5 +28,7 @@ namespace TestProject1
         [Fact]
         public void Test7() => Assert.Throws<ArgumentException>(() => _calc.CalculatePrice(100m, 101m));
 
+        [Fact]
+        public void Test8() => Assert.Equal (85+(47/100), _calc.CalculatePrice(100.55m, 15m));
     }
 }
